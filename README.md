@@ -2,7 +2,7 @@
 
 Um agente de inteligência artificial que atende clientes de pet shop no WhatsApp 24 horas por dia: apresenta serviços e preços, faz agendamentos, responde dúvidas e chama um atendente humano quando precisa. Cada agendamento cai direto na agenda e no CRM, o dono é avisado na hora e um dashboard mostra tudo ao vivo.
 
-Este repositório é uma **vitrine do projeto**: arquitetura, lógica, testes e resultados. O fluxo executável (JSON do n8n) não é publicado aqui — a implantação completa é configurada para cada cliente.
+Este repositório é uma **vitrine do projeto**: arquitetura, lógica, testes e resultados. O fluxo executável (JSON do n8n) não é publicado aqui — a implantação completa é configurada para cada cliente. A solução está em consolidação, com lançamento comercial previsto para janeiro de 2027.
 
 ## O problema
 
@@ -71,9 +71,9 @@ O painel lê a Agenda e o CRM que a automação atualiza e mostra, com atualiza�
 
 O mesmo modelo funciona para qualquer negócio que agenda pelo WhatsApp: pet shops, salões de beleza, barbearias, clínicas, estúdios e prestadores de serviço. O que muda é a tabela de serviços, os horários e os dados que o negócio precisa coletar — a estrutura (atendimento, agendamento, CRM, notificação e dashboard) é a mesma.
 
-## Demonstração
+## Lançamento
 
-A demonstração ao vivo (atendente no WhatsApp + dashboard) é apresentada em videochamada ou presencialmente. Para agendar uma apresentação, fale comigo pelo [LinkedIn](https://www.linkedin.com/in/jaimefilho/) ou veja meu [portfólio](https://muse.ai/s/portfolio-jaime-elias-filho-automacoes-oxo6wsh3xzxcpw/4-aIgi_GB7UbQoBubmaeYi--5UZvmEpFgy4NZhUn8gQ).
+A solução está em consolidação, com lançamento comercial previsto para janeiro de 2027. Para acompanhar o projeto, fale comigo pelo [LinkedIn](https://www.linkedin.com/in/jaimefilho/) ou veja meu [portfólio](https://muse.ai/s/portfolio-jaime-elias-filho-automacoes-oxo6wsh3xzxcpw/4-aIgi_GB7UbQoBubmaeYi--5UZvmEpFgy4NZhUn8gQ).
 
 ---
 
